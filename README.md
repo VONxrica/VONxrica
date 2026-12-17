@@ -18,7 +18,7 @@ AI Agents & Open Source
 
 Content, Culture & Entertainment
 
-Hearts2Hearts (하츠투하츠)
+💗 Hearts2Hearts (하츠투하츠)
 
 ## A little about me · 나에 대하여
 
